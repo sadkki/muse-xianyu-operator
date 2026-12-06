@@ -1,0 +1,4 @@
+external_id,title,description,price,cost,stock,status
+P001,Python Programming Ebook,Beginner friendly ebook,29.90,5.00,100,active
+P002,Data Analysis Course Notes,Course notes PDF,49.00,8.00,50,active
+P003,Design Template Pack,UI templates,19.90,2.00,2,active
