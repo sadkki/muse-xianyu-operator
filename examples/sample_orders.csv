@@ -1,0 +1,4 @@
+external_id,product_external_id,amount,cost,fee,status,created_at,delivered_at
+O001,P001,29.90,5.00,0.30,delivered,2026-12-01 10:00:00,2026-12-01 10:05:00
+O002,P002,49.00,8.00,0.49,delivered,2026-12-02 11:00:00,2026-12-02 11:03:00
+O003,P001,29.90,5.00,0.30,paid,2026-12-03 09:00:00,
