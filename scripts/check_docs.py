@@ -1,5 +1,8 @@
-#!/usr/bin/env python3
-"""Check bilingual docs: pairs exist, language-switch links present, relative links resolve, fences balanced."""
+"""Check bilingual docs: pairs exist, language-switch links present, relative links resolve, fences balanced.
+
+Run as: python3 scripts/check_docs.py (no shebang on purpose, so the check
+behaves the same regardless of the file's executable bit).
+"""
 import re
 import sys
 from pathlib import Path
